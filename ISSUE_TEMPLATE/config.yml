@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Security vulnerability
-    url: mailto:security@undenia.com
+    url: mailto:contact@undenia.com
     about: Please report vulnerabilities privately, never in a public issue.
   - name: Questions
     url: https://github.com/undenia/undenia/discussions
