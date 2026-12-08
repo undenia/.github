@@ -1,6 +1,9 @@
 # Getting help
 
-- **Questions and ideas**: GitHub Discussions in [`undenia/undenia`](https://github.com/undenia/undenia/discussions).
-- **Bugs**: open an issue with the bug report template.
-- **Security issues**: contact@undenia.com, never a public issue.
-- **Commercial support and the hosted platform**: contact@undenia.com.
+- **Questions and ideas**: [GitHub Discussions](https://github.com/undenia/undenia/discussions).
+- **Bugs and feature requests**: open an issue in the relevant repository with
+  its issue form.
+- **Documentation**: [undenia.com/docs](https://undenia.com/docs).
+- **Security vulnerabilities**: privately, as described in [SECURITY.md](SECURITY.md).
+  Never in a public issue.
+- **Hosted platform and commercial support**: contact@undenia.com.
