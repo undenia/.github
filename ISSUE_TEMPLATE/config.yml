@@ -1,8 +1,10 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Security vulnerability
-    url: mailto:contact@undenia.com
-    about: Please report vulnerabilities privately, never in a public issue.
-  - name: Questions
+  - name: Report a security vulnerability
+    url: https://github.com/undenia/.github/blob/main/SECURITY.md
+    about: >-
+      Never in a public issue. Use "Report a vulnerability" in the repository's
+      Security tab, or email contact@undenia.com.
+  - name: Ask a question
     url: https://github.com/undenia/undenia/discussions
-    about: Ask and answer questions in GitHub Discussions.
+    about: Questions, ideas and help with your setup go to GitHub Discussions.
